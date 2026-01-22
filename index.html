@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src="funciones.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto: Turnos</title>
+</head>
+<body class="body">
+    <div class="header">
+        <h1 class="titulo">Turnos online</h1>
+    <div class="logoContainer">
+        <img src="logo.png" alt="Logo de la clinica" class="logo">
+    </div>
+    </div>
+    <div>
+        <form class="formulario">
+
+    <fieldset class="datos">
+        <legend>Datos personales</legend>
+
+        <input type="text" placeholder="Apellido y nombre" required>
+        <input type="text" placeholder="D.N.I" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <input type="tel" placeholder="Teléfono" required>
+        <input type="text" placeholder="Obra social">
+        <div class="checkPaciente">
+            <label for="esPaciente">Es paciente habitual?</label>
+            <input type="checkbox" id="esPaciente">
+        </div>    
+    </fieldset>
+
+    <fieldset class="datos2">
+        <legend>Datos del turno</legend>
+
+        <label for="especialidad">Especialidad</label>
+        <input list="especialidades" id="especialidad" required>
+
+        <datalist id="especialidades">
+            <option value="Clínica médica">
+            <option value="Traumatología">
+            <option value="Pediatría">
+            <option value="Odontología">
+            <option value="Oftalmologia">
+            <option value="Endocrinologia">
+            <option value="Psicologia">    
+        </datalist>
+            <label for="fechaTurno">Fecha del turno:</label>
+            <input type="date" id="fechaturno">
+        <div class="checkEstudios">    
+            <label class="estudios" for="estudios">Tiene estudios para mostrar?</label>
+            <input class="estudios" type="checkbox" id="tieneEstudios">
+        </div>    
+    </fieldset>
+
+    <button class="boton" type="submit">Solicitar turno</button>
+
+</form>
+
+
+    </div>
+    <footer>
+        <p>Medicina privada s.a</p>
+    </footer>
+
+    
+
+    
+</body>
+</html>
