@@ -10,7 +10,6 @@
 
 <body class="body">
 
-    <!-- ================= HEADER ================= -->
     <div class="header">
         <h1 class="titulo">Turnos online</h1>
 
@@ -18,13 +17,11 @@
             <img src="logo.png" alt="Logo de la clinica" class="logo">
         </div>
 
-        <!-- Botón para abrir el modal de login / registro -->
         <button id="btnAuth" class="boton-login">Ingresar</button>
     </div>
 
-    <!-- ================= FORMULARIO DE TURNOS ================= -->
     <div>
-        <form class="formulario">
+        <form class="formulario" id="formTurno">
 
             <fieldset class="datos">
                 <legend>Datos personales</legend>
@@ -58,26 +55,28 @@
                 </datalist>
 
                 <label for="fechaTurno">Fecha del turno:</label>
-                <input type="date" id="fechaturno">
+                <input type="date" id="fechaTurno">
+                <label for="horaTurno">Hora del turno:</label>
+                <input type="time" id="horaTurno" name="horaTurno" required>
 
                 <div class="checkEstudios">    
-                    <label class="estudios" for="estudios">Tiene estudios para mostrar?</label>
+                    <label class="estudios" for="estudios">Tiene estudios para control?</label>
                     <input class="estudios" type="checkbox" id="tieneEstudios">
                 </div>    
             </fieldset>
 
             <button class="boton" id="botonTurno" type="submit">Solicitar turno</button>
+            <p id="mensajeTurno" ></p>
+
 
         </form>
     </div>
 
-    <!-- ================= FOOTER ================= -->
     <footer>
         <p>Medicina privada s.a</p>
     </footer>
 
-    <!-- ================= MODAL LOGIN / REGISTRO ================= -->
-    <!-- Se coloca al final del body por buena práctica -->
+    
     <dialog id="authDialog">
 
         <!-- LOGIN -->
@@ -95,7 +94,6 @@
             </p>
         </form>
 
-        <!-- REGISTRO -->
         <form id="registerForm" class="hidden">
             <h2>Registrarse</h2>
 

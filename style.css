@@ -5,7 +5,12 @@
 }
 
 .body {
-    background-color: rgb(111, 171, 125);
+    background-image: url('imagenFondo.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
@@ -19,7 +24,7 @@
 
 .titulo {
     font-size: 34px;
-    color: whitesmoke;
+    color: grey;
 }
 
 .logoContainer {
@@ -35,13 +40,16 @@
     object-fit: cover;
 }
 
-.formulario {
+.formulario,
+#formTurno {
     display: flex;
     flex-direction: column;
     gap: 15px;
     max-width: 400px;
     margin: 0 auto 30px auto;
 }
+
+
 
 .datos,
 .datos2 {
@@ -92,7 +100,7 @@ input[type="checkbox"] {
 
 footer {
     text-align: center;
-    color: whitesmoke;
+    color: black;
     margin-bottom: 20px;
 }
 /* ==========================
@@ -129,3 +137,16 @@ dialog::backdrop {
 .boton-login:hover {
     background-color: #255a3f;
 }
+#mensajeTurno {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #2e7d32;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  display: none;
+}
+
+
+
